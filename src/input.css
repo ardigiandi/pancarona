@@ -9,7 +9,9 @@
   --color-abu: #535a56;
   --color-abuborder: #CFD6D9;
   --color-abusoft: #fbfbfb;
+  --color-abuabu: #F6F6F6;
   --tracking-tightest: -0.7px;
+
 }
 
 @utility no-scrollbar {

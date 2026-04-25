@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./output.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="flex flex-col lg:flex-row justify-between w-full px-5 lg:px-0">
+      <div class="w-full lg:w-[45%] flex flex-col lg:px-25 mt-16 lg:mt-37.5">
+        <h1 class="text-2xl font-medium tracking-tightest">
+          Create Your Account
+        </h1>
+        <p class="text-sm text-abu mt-4">
+          Join Pancarona and start your style journey today.
+        </p>
+
+        <div class="flex flex-col gap-8 mt-12">
+          <!-- FullName -->
+          <div class="flex flex-col gap-4">
+            <label for="email" class="text-base tracking-tightest">
+              Full Name
+            </label>
+
+            <div class="relative">
+              <img
+                src="../assets/user.svg"
+                alt="email icon"
+                class="absolute left-4 top-1/2 -translate-y-1/2"
+              />
+
+              <input
+                id="name"
+                type="email"
+                placeholder="Enter your full name"
+                class="w-full py-3 pl-10 pr-4 border border-abuborder rounded-full outline-none"
+              />
+            </div>
+          </div>
+
+          <!-- Email -->
+          <div class="flex flex-col gap-4">
+            <label for="email" class="text-base tracking-tightest">
+              Email Address
+            </label>
+
+            <div class="relative">
+              <img
+                src="../assets/sms.svg"
+                alt="email icon"
+                class="absolute left-4 top-1/2 -translate-y-1/2"
+              />
+
+              <input
+                id="name"
+                type="email"
+                placeholder="example@email.com"
+                class="w-full py-3 pl-10 pr-4 border border-abuborder rounded-full outline-none"
+              />
+            </div>
+          </div>
+
+          <!-- Password -->
+          <div class="flex flex-col gap-4">
+            <label for="password" class="text-base tracking-tightest">
+              Password
+            </label>
+
+            <div class="relative">
+              <img
+                src="../assets/lock.svg"
+                alt="lock icon"
+                class="absolute left-4 top-1/2 -translate-y-1/2"
+              />
+
+              <input
+                id="password"
+                type="password"
+                placeholder="••••••••••••"
+                class="w-full py-3 pl-10 pr-10 border border-abuborder rounded-full outline-none"
+              />
+
+              <img
+                src="../assets/eye-slash.svg"
+                alt="toggle password"
+                class="absolute right-4 top-1/2 -translate-y-1/2 cursor-pointer"
+              />
+            </div>
+          </div>
+
+          <div class="flex items-center gap-2">
+            <input type="checkbox" class="w-5 h-5" />
+            <h1 class="text-sm tracking-tightest">
+              I agree to the Terms and Privacy Policy
+            </h1>
+          </div>
+
+          <div>
+            <button
+              class="text-center p-3.5 bg-maroon w-full rounded-full text-white"
+            >
+              Sign Up
+            </button>
+            <p class="text-center m-6">
+              Already have an account?
+              <a href="#" class="text-maroon">Sign In</a>
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="hidden w-full lg:w-[55%] lg:flex gap-2.5">
+        <div class="flex flex-col gap-2.5">
+          <img src="../assets/frame1.png" alt="" />
+          <img src="../assets/frame2.png" alt="" />
+        </div>
+        <div class="flex flex-col gap-2.5">
+          <img src="../assets/frame3.png" alt="" />
+          <img src="../assets/frame4.png" alt="" />
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

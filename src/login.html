@@ -7,8 +7,8 @@
     <title>Document</title>
   </head>
   <body>
-    <div class="flex justify-between w-full">
-      <div class="w-[45%] flex flex-col px-25 mt-37.5">
+    <div class="flex flex-col lg:flex-row justify-between w-full px-5 lg:px-0">
+      <div class="w-full lg:w-[45%] flex flex-col lg:px-25 mt-16 lg:mt-37.5">
         <h1 class="text-2xl font-medium tracking-tightest">Welcome Back 👋</h1>
         <p class="text-sm text-abu mt-4">
           Sign in to continue shopping and track your orders.
@@ -64,9 +64,28 @@
               />
             </div>
           </div>
+
+          <div class="flex justify-between">
+            <div class="flex items-center gap-2">
+              <input type="checkbox" class="w-5 h-5">
+              <h1 class="text-sm tracking-tightest">Keep me signed in</h1>
+            </div>
+            <p class="text-sm tracking-tightest">Forget Password?</p>
+          </div>
+
+          <div>
+            <button class="text-center p-3.5 bg-maroon w-full rounded-full text-white">
+              Sign In
+              
+            </button>
+            <p class="text-center m-6">
+              Don’t have an account?
+              <a href="#" class="text-maroon">Sign Up</a>
+            </p>
+          </div>
         </div>
       </div>
-      <div class="w-[55%] flex gap-2.5">
+      <div class="w-full hidden lg:flex lg:w-[55%] gap-2.5">
         <div class="flex flex-col gap-2.5">
           <img src="../assets/frame1.png" alt="" />
           <img src="../assets/frame2.png" alt="" />
